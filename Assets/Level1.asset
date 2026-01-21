@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e432229ecd97f4e4794f7a3c157d7a7e, type: 3}
+  m_Name: Level1
+  m_EditorClassIdentifier: 
+  levelNumber: 1
+  levelName: Beginner
+  enemyPrefabs:
+  - {fileID: 2712586930410962107, guid: d9350f8c6794caa4fa145f49af4e2214, type: 3}
+  spawnInterval: 3
+  enemySpeed: 2
+  survivalTime: 20
+  enemiesToKill: 10
+  backgroundColor: {r: 1, g: 0, b: 1, a: 1}
